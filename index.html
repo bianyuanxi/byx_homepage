@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>我的个人主页</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f4f7fa;font-family:system-ui,sans-serif;color:#333;padding:30px}
+.container{max-width:700px;margin:0 auto;background:#fff;padding:32px;border-radius:12px;box-shadow:0 2px 12px #00000015}
+h1{text-align:center;margin-bottom:16px;color:#224}
+.info{margin:20px 0;line-height:1.8}
+.btn{padding:8px 16px;background:#2563eb;color:white;border:none;border-radius:6px;cursor:pointer}
+.btn:hover{background:#1d4ed8}
+#tip{margin-top:12px;color:#666}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>你好，我是边缘玺</h1>
+  <div class="info">
+    <p>📌 简介：热爱编程，正在学习 Web、Git 与前端开发</p>
+    <p>📚 兴趣：代码、数学、学习笔记</p>
+    <p>📬 目标：持续练习，把项目部署到公网</p>
+  </div>
+  <button class="btn" onclick="showMsg()">点我交互</button>
+  <div id="tip"></div>
+</div>
+<script>
+function showMsg(){
+  document.getElementById("tip").innerText="✅ 交互成功！这个网页可以正常运行";
+}
+</script>
+</body>
+</html>
